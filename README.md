@@ -37,10 +37,3 @@ Download `application_train.csv` and `installments_payments.csv` from Kaggle int
 ```
 streamlit run app.py
 ```
-
-## Next steps
-
-- Add the bureau data (loans at other lenders)
-- Tune LightGBM
-- Check calibration
-- Validate on a later time period instead of a random split
