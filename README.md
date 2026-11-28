@@ -33,14 +33,7 @@ The main drivers are the external credit scores, late payments on previous loans
 ```
 pip install -r requirements.txt
 ```
-Download `application_train.csv` and `installments_payments.csv` from Kaggle into a `data/` folder, run the notebook, then:
+Download `application_train.csv` and `installments_payments.csv` from Kaggle https://www.kaggle.com/competitions/home-credit-default-risk/data into a `data/` folder, run the notebook, then:
 ```
 streamlit run app.py
 ```
-
-## Next steps
-
-- Add the bureau data (loans at other lenders)
-- Tune LightGBM
-- Check calibration
-- Validate on a later time period instead of a random split

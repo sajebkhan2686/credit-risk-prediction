@@ -1,6 +1,3 @@
-# Simple Streamlit app for the credit risk model.
-# Run the notebook first (it creates model.joblib), then: streamlit run app.py
-
 import joblib
 import numpy as np
 import pandas as pd
